@@ -1,1 +1,6 @@
-phone
+person
+bicycle
+car
+motorcycle
+bus
+truck
